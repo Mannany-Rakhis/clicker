@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Laser Click</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game">
+    <h1>🚀 Laser Click</h1>
+    <button id="clickButton">🌌</button>
+    <div id="count">Energie : 0</div>
+    <div id="shop">
+      <div class="upgrade" onclick="buyUpgrade(1)">Réacteur à Plasma (<span id="cost1">10</span>)</div>
+      <div class="upgrade" onclick="buyUpgrade(2)">Laser à Ions (<span id="cost2">25</span>)</div>
+      <div class="upgrade" onclick="buyUpgrade(3)">Auto Clicker (<span id="cost3">50</span>)</div>
+      <div class="upgrade" onclick="buyUpgrade(4)">lasers Galactiques (<span id="cost4">100</span>)</div>
+      <div class="upgrade" onclick="buyUpgrade(5)">Boost Hyperdrive (<span id="cost5">200</span>)</div>
+      <div class="upgrade" onclick="buyUpgrade(6)">Amplificateur (<span id="cost6">300</span>)</div>
+      <div class="upgrade" onclick="buyUpgrade(7)">Étoiles Stellaires (<span id="cost7">500</span>)</div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
